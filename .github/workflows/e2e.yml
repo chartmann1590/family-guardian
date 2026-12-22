@@ -12,20 +12,13 @@ on:
       - '.github/workflows/e2e.yml'
   pull_request:
     branches: [master, main]
-    paths:
-      - 'server/**'
-      - 'android/**'
-      - 'e2e/**'
-      - 'docker-compose.yml'
-      - 'scripts/**'
-      - '.github/workflows/e2e.yml'
 
 permissions:
   contents: read
 
 jobs:
   e2e:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
