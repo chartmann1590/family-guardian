@@ -11,12 +11,6 @@ on:
       - '.github/workflows/docker-ci.yml'
   pull_request:
     branches: [master, main]
-    paths:
-      - 'server/**'
-      - 'android/**'
-      - 'docker-compose.yml'
-      - 'scripts/**'
-      - '.github/workflows/docker-ci.yml'
 
 permissions:
   contents: read
