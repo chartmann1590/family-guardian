@@ -8,9 +8,6 @@ on:
       - '.github/workflows/server-ci.yml'
   pull_request:
     branches: [master, main]
-    paths:
-      - 'server/**'
-      - '.github/workflows/server-ci.yml'
 
 permissions:
   contents: read
