@@ -12,13 +12,6 @@ on:
       - '.github/workflows/e2e.yml'
   pull_request:
     branches: [master, main]
-    paths:
-      - 'server/**'
-      - 'android/**'
-      - 'e2e/**'
-      - 'docker-compose.yml'
-      - 'scripts/**'
-      - '.github/workflows/e2e.yml'
 
 permissions:
   contents: read
